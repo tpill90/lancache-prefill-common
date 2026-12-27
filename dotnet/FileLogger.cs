@@ -6,7 +6,7 @@
     /// </summary>
     public static class FileLogger
     {
-        private const string LogFilePath = "app.log";
+        private static readonly string LogFilePath = Path.Combine(AppContext.BaseDirectory, "app.log");
         private static readonly object LockObject = new object();
 
         internal static void Log(string message)
